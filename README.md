@@ -97,11 +97,8 @@ Para VPN Site-to-Site, los clientes conservan sus IP LAN. La evidencia del cifra
 ## Documentación
 
 - [Guía completa de implementación](HOW_TO.md)
-- [Informe técnico Word](documentation/secure-multisite-network-infrastructure-report.docx)
 - [Informe técnico PDF](documentation/secure-multisite-network-infrastructure-report.pdf)
 - [Configuraciones de referencia sanitizadas](configurations/)
-- [Script para abrir nueve sesiones SSH](scripts/Open-Nine-RADIUS-SSH-Sessions.ps1)
-- [Checklist de evidencia](evidence/README.md)
 
 ## Consideraciones técnicas
 
