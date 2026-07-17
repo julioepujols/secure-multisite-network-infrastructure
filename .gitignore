@@ -1,0 +1,10 @@
+*.pfx
+*.key
+*.pem
+*.log
+*.bak
+*.tmp
+*startup-config*
+*nps-export*
+secrets.*
+.env
